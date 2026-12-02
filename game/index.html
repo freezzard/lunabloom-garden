@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lunabloom — Moonlit Garden Keeper</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #070a1a; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, serif; }
+  #lunawrap { width: 1280px; }
+  #lunacanvas { display: block; width: 1280px; height: 720px; background: #0b1030; border: 2px solid #2c3560; }
+  #lunahint { color: #9aa7e8; font-size: 13px; text-align: center; padding: 6px 0 0 0; letter-spacing: 0.4px; }
+</style>
+</head>
+<body>
+<div id="lunawrap">
+  <canvas id="lunacanvas" width="1280" height="720"></canvas>
+  <div id="lunahint">Click a bed to plant &middot; W watering can &middot; H harvest basket &middot; 1-4 pick a seed &middot; N end the night &middot; S sell harvest</div>
+</div>
+<script src="src/moonphase.js"></script>
+<script src="src/plantdefs.js"></script>
+<script src="src/gardenbeds.js"></script>
+<script src="src/critters.js"></script>
+<script src="src/rendering.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/input.js"></script>
+<script src="src/soundfx.js"></script>
+<script src="src/gamestate.js"></script>
+<script src="src/shotsetup.js"></script>
+<script src="src/mainloop.js"></script>
+</body>
+</html>
